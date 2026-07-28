@@ -33,7 +33,9 @@ async def main():
     dp = Dispatcher()
 
     # Middleware va Routerlarni ulash
-    dp.update.outer_middleware(SubscriptionMiddleware())
+    dp.message.outer_middleware(SubscriptionMiddleware())
+    dp.callback_query.outer_middleware(SubscriptionMiddleware())
+    
     dp.include_router(admin_router)
     dp.include_router(user_router)
 
