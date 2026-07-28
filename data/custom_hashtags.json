@@ -1,0 +1,234 @@
+{
+  "trend": {
+    "title": "🚀 Reels & Rek Top Trendlar",
+    "description": "Eng ko'p organik ko'rish beruvchi va tavsiya etiladigan umumiy trend hashtaglar:",
+    "tags": [
+      "#reels",
+      "#reelsinstagram",
+      "#viral",
+      "#explorepage",
+      "#trending",
+      "#instareels",
+      "#reelsuzb",
+      "#uzbekistan",
+      "#tashkent",
+      "#reelsviral",
+      "#reelsvideo",
+      "#fyp",
+      "#rek",
+      "#rekomendatsii",
+      "#top",
+      "#/start"
+    ]
+  },
+  "biznes": {
+    "title": "💼 Biznes & Daromad",
+    "description": "Biznes, investitsiya va shaxsiy o'sish kontentlari uchun:",
+    "tags": [
+      "#biznes",
+      "#biznesuz",
+      "#daromad",
+      "#tadbirkorlik",
+      "#motivatsiya",
+      "#pul",
+      "#moliya",
+      "#investitsiya",
+      "#successuz",
+      "#startupuz",
+      "#tashkentbiznes",
+      "#biznesmakon",
+      "#biznesgoya",
+      "#moliyaerkinligi"
+    ]
+  },
+  "mobilografiya": {
+    "title": "📸 Mobilografiya",
+    "description": "Video montaj, syomka va estetika kontentlari uchun:",
+    "tags": [
+      "#mobilografiya",
+      "#videomaking",
+      "#capcut",
+      "#edituzb",
+      "#contentcreator",
+      "#reelsedit",
+      "#cinematic",
+      "#aesthetic",
+      "#behindthescenes",
+      "#iphonephotography",
+      "#filmmaking",
+      "#capcutedit",
+      "#videocreator",
+      "#mobilevideography"
+    ]
+  },
+  "motivatsiya": {
+    "title": "🧠 Motivatsiya & Hikmatlar",
+    "description": "Iqtiboslar, rivojlanish va psixologiya uchun:",
+    "tags": [
+      "#motivatsiya",
+      "#ruhiyat",
+      "#maqsad",
+      "#omad",
+      "#ilhom",
+      "#hayot",
+      "#aforizmlar",
+      "#iqtibos",
+      "#fikr",
+      "#orzu",
+      "#intilish",
+      "#muvaffaqiyat",
+      "#psixologiya",
+      "#shaxsiyrivojlanish"
+    ]
+  },
+  "fashion": {
+    "title": "👗 Beauty & Fashion",
+    "description": "Styling, pardoz va kiyim-kechak kontenti uchun:",
+    "tags": [
+      "#fashionuz",
+      "#styleuz",
+      "#beautyuz",
+      "#makeuptutorial",
+      "#lookoftheday",
+      "#outfitinspiration",
+      "#kiyimlar",
+      "#moda",
+      "#styleinspo",
+      "#makeuplover",
+      "#tashtrend",
+      "#beautytips",
+      "#uzbekfashion",
+      "#ootd"
+    ]
+  },
+  "food": {
+    "title": "🍔 Food & Retseptlar",
+    "description": "Taomlar, oshpazlik va restoranlar sharhi uchun:",
+    "tags": [
+      "#fooduz",
+      "#milliytaomlar",
+      "#retseptlar",
+      "#foodblog",
+      "#masalliqlar",
+      "#pazandachilik",
+      "#shirinliklar",
+      "#tashkentfood",
+      "#foodporn",
+      "#recipe",
+      "#delicious",
+      "#homecooking",
+      "#milliytam",
+      "#fastfooduz"
+    ]
+  },
+  "auto": {
+    "title": "🚗 Avto & Tech",
+    "description": "Mashinalar, tuning va gadjetlar uchun:",
+    "tags": [
+      "#autouz",
+      "#chevroletuz",
+      "#avto",
+      "#carstagram",
+      "#carsuz",
+      "#tuning",
+      "#techuz",
+      "#gadgets",
+      "#malibu2",
+      "#gentra",
+      "#carsofinstagram",
+      "#speed",
+      "#tashkentcars",
+      "#autoedit"
+    ]
+  },
+  "travel": {
+    "title": "🌍 Sayohat & Manzaralar",
+    "description": "Turizm, tabiat va sayohat videolari uchun:",
+    "tags": [
+      "#traveluz",
+      "#nature",
+      "#uzbekistantravel",
+      "#samarkand",
+      "#tashkent",
+      "#travelblogger",
+      "#bukhara",
+      "#khiva",
+      "#mountains",
+      "#wanderlust",
+      "#beautifuldestinations",
+      "#travelphotography",
+      "#naturelovers"
+    ]
+  },
+  "sport": {
+    "title": "🏋️ Sport & Fitness",
+    "description": "Workout, sport va sog'lom turmush tarzi uchun:",
+    "tags": [
+      "#fitnessuz",
+      "#sportuz",
+      "#gymuz",
+      "#workout",
+      "#bodybuilding",
+      "#fitnesstips",
+      "#soglomturmushtarzi",
+      "#fitnes",
+      "#sport",
+      "#training",
+      "#uzbeksport",
+      "#gymmotivation",
+      "#healthylifestyle"
+    ]
+  },
+  "gaming": {
+    "title": "🎮 Gaming & PUBG",
+    "description": "O'yinlar, PUBG va kibersport videolar uchun:",
+    "tags": [
+      "#gaminguz",
+      "#pubguz",
+      "#pubgmobile",
+      "#pubguzbekistan",
+      "#cybersportuz",
+      "#gamer",
+      "#streameruz",
+      "#gamingcommunity",
+      "#pubghighlights",
+      "#gameplay",
+      "#pubgclips",
+      "#montage"
+    ]
+  },
+  "education": {
+    "title": "📚 Ta'lim & IELTS",
+    "description": "Kitooblar, ta'lim, ingliz tili va talabalar uchun:",
+    "tags": [
+      "#talimuz",
+      "#ieltsuz",
+      "#ingliztili",
+      "#uzbekistan_education",
+      "#ilm",
+      "#studentuz",
+      "#kitoblar",
+      "#englishuz",
+      "#studygram",
+      "#bilim",
+      "#univer",
+      "#learning"
+    ]
+  },
+  "humor": {
+    "title": "😂 Yumor & Vine",
+    "description": "Prikol, vayn va kulgili kontentlar uchun:",
+    "tags": [
+      "#uzbvine",
+      "#prikoluz",
+      "#yumoruz",
+      "#vinesuz",
+      "#kulgulivideo",
+      "#funnyuz",
+      "#uzbeksmiles",
+      "#prikollar",
+      "#tiktokuz",
+      "#vineuz"
+    ]
+  }
+}
